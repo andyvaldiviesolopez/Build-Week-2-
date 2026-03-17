@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dettaglio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="header.css">
+    <link rel="stylesheet" href="styleDettaglio.css">
+    
+
+</head>
+<body>
+    <header class="topbar">
+        <nav class="navbar navbar-expand-lg py-3">
+            <div class="container-xl"><!--fix-->
+
+                <!-- logo -->
+                <a href="/index.html" class="navbar-brand brand me-0">
+                    <img src="assets/logo-pink.png" alt="Airbnb logo">
+                </a>
+
+                    <!-- bottone hamburger -->
+                <button class="navbar-toggler custom-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#airbnbNavbar" aria-controls="airbnbNavbar" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                    <!-- contenuto collassabile -->
+                <div class="collapse navbar-collapse justify-content-end" id="airbnbNavbar">
+
+                    <!-- parte destra -->
+                        <div class="d-flex flex-column flex-lg-row align-items-start align-items-lg-center gap-2 gap-lg-3 topbar-right">
+                        <a href="#" class="host-link text-decoration-none">Become a host</a>
+
+                        <button class="icon-btn d-flex align-items-center justify-content-center" type="button">
+                            <i class="bi bi-globe"></i>
+                        </button>
+
+                        <button class="profile-btn align-items-center gap-2" type="button">
+                            <i class="bi bi-list" style="color: black;"></i>
+                            <i class="bi bi-person-circle"></i>
+                        </button>
+                        </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <div class="container-md">
+            <section class="mb-5" id="section-Image">
+                <h3 class="text-capitalize">blarmor home</h3>
+                <div id="info-section-Image">
+                    <div id="ratings-section-Image">
+                        <p><span>4</span>, 6 ratings</p>
+                        <p class="text-capitalize">inverness</p>
+                    </div>
+                    <div id="others-actions">
+                        <a href="#" class="d-flex gap-1">
+                            <i class="bi bi-box-arrow-up"></i>
+                            <p>Share</p>
+                        </a>
+                        <a href="#" class="d-flex gap-1">
+                            <i class="bi bi-heart"></i>
+                            <p>Save</p>
+                        </a>
+                        
+                    </div>
+                </div>
+                <div class="container" id="images">
+                    <div class="row g-2">
+                        <div class="col-12 col-md-6">
+                            <img src="./assets/1.webp" alt="immagine bnb" >
+                        </div>
+                        <div class="col-12 col-md-6">
+                            <div class="row g-2">
+                                <div class="col-6">
+                                    <img src="./assets/2.webp" alt="airbnb">
+                                </div>
+                                <div class="col-6">
+                                    <img src="./assets/3.webp" alt="airbnb">
+                                </div>
+                                <div class="col-6">
+                                    <img src="./assets/4.webp" alt="airbnb">
+                                </div>
+                                <div class="col-6">
+                                    <img src="./assets/5.webp" alt="airbnb">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section id="section-Descrizione">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-12 col-md-6">
+                            <h5 class="text-capitalize">house - host: Erica</h5>
+                            <div class="d-flex" id="descriptionPlace">
+                                <p style="white-space: nowrap;">3 rooms</p>
+                                <p>Perfect place to visit the Loch Ness and go looking for Nessie</p>
+                            </div>
+                            
+                            <a href="#">Show host details</a>
+                            
+                            <ul>
+                                <li>
+                                    <i class="bi bi-house-door"></i>
+                                    <div>
+                                        <p>House</p>
+                                        <p>You will have the whole premise for you.</p>
+                                    </div>
+                                </li>
+                                <li>
+                                    <i class="bi bi-stars"></i>
+                                    <div>
+                                        <p>advanced cleaning methods</p>
+                                        <p>The host is committing to our 5-step cleaning process.</p>
+                                    </div>
+                                </li>
+                                <li>
+                                    <i class="bi bi-geo-alt"></i>
+                                    <div>
+                                        <p>inverness</p>
+                                        <p>5 Kilmore Rd</p>
+                                    </div>
+                                </li>
+                                <li>
+                                    <i class="bi bi-calendar3"></i>
+                                    <div>
+                                        <p>cancellation terms and fees</p>
+                                        <p>Add your travel dates to know details about cancellation fees and terms.</p>
+                                    </div>
+                                </li>
+                                <li>
+                                    <i class="bi bi-book"></i>
+                                    <div>
+                                        <p>rules of the house</p>
+                                        <p>It's forbidden to host parties, bring animals and smoke.</p>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="col-12 col-md-6">
+                            <div class="d-flex justify-content-center">
+                                <form class="row justify-content-center" id="datePrice">
+                                    <div class="d-flex justify-content-between mb-4">
+                                        <p>Add dates to <br>see the prices</p>
+                                        <div class="d-flex gap-3">
+                                            <i class="bi bi-star-fill"></i>
+                                            <p>4.0, 6 reviews</p>
+                                        </div>
+                                    </div>
+                                    <div class="container" id="formsDateGuest">
+                                        <div class="row">
+                                            <div class="col-6 p-0 " id="firstFormDate">
+                                                <input type="date">
+                                            </div>
+                                            <div class="col-6 p-0">
+                                                <input type="date">
+                                            </div>
+                                        </div>
+                                        <div class="row">
+                                            <div class="col-12 p-0">
+                                                <input type="text" placeholder="Guest">
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    <button type="submit">Cancel Booking</button>
+                                    
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="container mb-5">
+                    <div class="row mb-4">
+                        <div class="col-12 col-md-8">
+                            <label for="fname" class="form-label">Name</label>
+                            <input type="text" class="form-control" id="fname" name="firstname" placeholder="Enter Name">
+                        </div>
+                        <div class="col-12 col-md-4">
+                            <label for="rating" class="form-label">Rating</label>
+                            <select class="form-select" id="rating" name="ratings">
+                                <option value="1">
+                                    ★
+                                </option>
+                                <option value="2">
+                                    ★★
+                                </option>
+                                <option value="3">
+                                    ★★★
+                                </option>
+                                <option value="4">
+                                    ★★★★
+                                </option>
+                                <option value="5">
+                                    ★★★★★
+                                </option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col">
+                            <label for="floatingTextarea2" class="form-label">Comments</label>
+                            <textarea class="form-control" placeholder="Leave a comment here" id="floatingTextarea2" style="height: 200px"></textarea>
+                        </div>
+                    </div>
+                </form>
+                
+            </section>
+            <section id="section-Recensioni">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-12 col-md-6 commentUser">
+                            <div class="infoUtente">
+                                <div>
+                                    <img src="/assets/propic.png" alt="immagine profilo" class="img-fluid">
+                                </div>
+                                <div>
+                                    <p>Noemi</p>
+                                    <p>Jan 2021</p>
+                                </div>
+                            </div>
+                            <p>Contrary to other reviews, I was cold and couldn't figure out how to turn on the heating...Otherwise amazing house</p>
+                        </div>
+                        <div class="col-12 col-md-6 commentUser">
+                            <div class="infoUtente">
+                                <div>
+                                    <img src="/assets/propic.png" alt="immagine profilo" class="img-fluid">
+                                </div>
+                                <div>
+                                    <p>Enrico</p>
+                                    <p>Jan 2021</p>
+                                </div>
+                            </div>
+                            <p>Amazing place, I've been here with my dauther to take pictures and we were not disappointed!</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+        
+    </main>
+    <footer>
+
+        <div class="container">
+            <div class="row">
+                <div class="col-12 col-md-4">
+
+                    <h6>Assistenza</h6>
+                    <ul>
+                        <li><a href="#">Centro Assistenza</a></li>
+                        <li><a href="#">Ricevi assistenza per un problema legato alla sicurezza</a></li>
+                        <li><a href="#">AirCover</a></li>
+                        <li><a href="#">Antidiscriminazione</a></li>
+                        <li><a href="#">Supporto alla disabilità</a></li>
+                        <li><a href="#">Opzioni di cancellazione</a></li>
+                        <li><a href="#">Segnala problema nel quartiere</a></li>
+                        
+                    </ul>
+                </div>
+
+                <div class="col-12 col-md-4">
+
+                    <h6>Ospitare</h6>
+                    <ul>
+                        <li><a href="#">Apri un Airbnb</a></li>
+                        <li><a href="#">Proponi la tua esperienza su Airbnb</a></li>
+                        <li><a href="#">Proponi il tuo servizio su Airbnb</a></li>
+                        <li><a href="#">AirCover per gli host</a></li>
+                        <li><a href="#">Risorse per gli host</a></li>
+                        <li><a href="#">Forum della community</a></li>
+                        <li><a href="#">Ospitare responsabilmente</a></li>
+                        <li><a href="#">Partecipa a una lezione gratuita sull'ospitalità</a></li>
+                        <li><a href="#">Trova un co-host</a></li>
+                        <li><a href="#">Invita un host</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-12 col-md-4">
+
+                    <h6>Airbnb</h6>
+                    <ul>
+                        <li><a href="#">2026 Summer Release</a></li>
+                        <li><a href="#">Newsroom</a></li>
+                        <li><a href="#">Opportunità di lavoro</a></li>
+                        <li><a href="#">Investitori</a></li>
+                        <li><a href="#">Gift card</a></li>
+                        <li><a href="#">Soggiorni con Airbnb.org</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-divider"></div>
+
+            <div class="footer-bottom">
+                 <div class="footer-left">
+                    <span>© 2026 Airbnb, Inc.</span> 
+                    <span>·</span>
+                    <a href="#">Privacy</a>
+                    <span>·</span>
+                    <a href="#">Termini</a>
+                    <span>·</span>
+                    <a href="#">Dettagli dell'azienda</a>
+                </div>
+
+                <div class="footer-right">
+                    <i class="bi bi-globe2"></i>
+                    <span>Italiano(IT)</span>
+                    <span>€ EUR</span>
+                    <i class="bi bi-facebook"></i>
+                    <i class="bi bi-twitter-x"></i>
+                    <i class="bi bi-instagram"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script src="script.js"></script>
+</body>
+</html>
